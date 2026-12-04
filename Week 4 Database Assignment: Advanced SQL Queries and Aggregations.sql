@@ -23,12 +23,12 @@ SELECT
     quantity_ordered,
     SUM(quantity_ordered * price) AS total_price
 FROM order_details
-GROUP BY product_code, quantity_ordered;
+GROUP BY product_code;
 
 
 4. Highest payment amount for each check number
 SELECT 
-    check)number,
+    check_number,
     MAX(amount) AS highest_payment
 FROM payments
 GROUP BY check_number;
